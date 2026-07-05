@@ -34,11 +34,7 @@ Become a Software Engineer at a product-based company.
 
 ### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RajkumarChaudhary05&show_icons=true&theme=tokyonight)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
 
 ## 🌐 Connect With Me
 
